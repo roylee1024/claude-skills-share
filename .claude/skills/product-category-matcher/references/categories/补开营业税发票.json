@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "补开营业税发票",
+    "codes": [
+      "6030000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

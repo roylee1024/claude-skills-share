@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "代理进口免税货物货款",
+    "codes": [
+      "6090000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

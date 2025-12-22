@@ -1,0 +1,146 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "纸印刷品文教产品",
+    "codes": [
+      "1060000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1060100",
+        "name": "纸制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1060101",
+            "name": "纸制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1060200",
+        "name": "印刷品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1060201",
+            "name": "印刷品",
+            "level": "jie"
+          },
+          {
+            "code": "1060204",
+            "name": "磁介质复制品",
+            "level": "jie"
+          },
+          {
+            "code": "1060205",
+            "name": "非磁介质复制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1060300",
+        "name": "软件电子出版物",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1060301",
+            "name": "软件",
+            "level": "jie"
+          },
+          {
+            "code": "1060302",
+            "name": "电子出版物",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1060400",
+        "name": "文教体育用品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1060401",
+            "name": "文具",
+            "level": "jie"
+          },
+          {
+            "code": "1060403",
+            "name": "教具",
+            "level": "jie"
+          },
+          {
+            "code": "1060404",
+            "name": "墨水",
+            "level": "jie"
+          },
+          {
+            "code": "1060406",
+            "name": "体育用品",
+            "level": "jie"
+          },
+          {
+            "code": "1060407",
+            "name": "乐器",
+            "level": "jie"
+          },
+          {
+            "code": "1060408",
+            "name": "玩具",
+            "level": "jie"
+          },
+          {
+            "code": "1060409",
+            "name": "游乐场设备",
+            "level": "jie"
+          },
+          {
+            "code": "1060410",
+            "name": "游艺器材",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1060500",
+        "name": "工艺品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1060501",
+            "name": "工艺品",
+            "level": "jie"
+          },
+          {
+            "code": "1060509",
+            "name": "珠宝首饰",
+            "level": "jie"
+          },
+          {
+            "code": "1060511",
+            "name": "保健休闲用品",
+            "level": "jie"
+          },
+          {
+            "code": "1060512",
+            "name": "日用杂品",
+            "level": "jie"
+          },
+          {
+            "code": "1060513",
+            "name": "宠物用品",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

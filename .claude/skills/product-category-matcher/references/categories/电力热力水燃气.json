@@ -1,0 +1,62 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "电力热力水燃气",
+    "codes": [
+      "1100000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1100100",
+        "name": "电力热力冷气",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1100101",
+            "name": "发电及供电",
+            "level": "jie"
+          },
+          {
+            "code": "1100102",
+            "name": "热力",
+            "level": "jie"
+          },
+          {
+            "code": "1100103",
+            "name": "冷气",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1100200",
+        "name": "燃气",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1100201",
+            "name": "燃气",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1100300",
+        "name": "水冰雪",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1100301",
+            "name": "水冰雪",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

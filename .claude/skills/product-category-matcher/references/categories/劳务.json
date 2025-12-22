@@ -1,0 +1,22 @@
+{
+  "parent": {
+    "code": "2000000",
+    "name": "劳务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "劳务",
+    "codes": [
+      "2010000",
+      "2020000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "2010100",
+        "name": "劳务",
+        "level": "zhang"
+      }
+    ]
+  }
+}

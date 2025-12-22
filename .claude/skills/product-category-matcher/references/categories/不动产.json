@@ -1,0 +1,34 @@
+{
+  "parent": {
+    "code": "5000000",
+    "name": "不动产",
+    "level": "pian"
+  },
+  "category": {
+    "name": "不动产",
+    "codes": [
+      "5010000",
+      "5020000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "5010100",
+        "name": "不动产",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "5010101",
+            "name": "不动产",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "5019900",
+        "name": "不动产",
+        "level": "zhang"
+      }
+    ]
+  }
+}

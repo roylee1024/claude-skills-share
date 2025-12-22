@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "代收印花税",
+    "codes": [
+      "6040000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

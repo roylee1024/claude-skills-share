@@ -1,0 +1,21 @@
+{
+  "parent": {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "建筑服务",
+    "codes": [
+      "3050000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "3050100",
+        "name": "建筑服务",
+        "level": "zhang"
+      }
+    ]
+  }
+}

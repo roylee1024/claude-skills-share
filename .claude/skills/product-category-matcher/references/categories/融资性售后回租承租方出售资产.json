@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "融资性售后回租承租方出售资产",
+    "codes": [
+      "6060000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

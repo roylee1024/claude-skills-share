@@ -1,0 +1,62 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "纺织服装皮革产品",
+    "codes": [
+      "1040000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1040100",
+        "name": "纺织产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1040101",
+            "name": "纺织产品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1040200",
+        "name": "服装鞋帽",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1040201",
+            "name": "服装",
+            "level": "jie"
+          },
+          {
+            "code": "1040204",
+            "name": "鞋",
+            "level": "jie"
+          },
+          {
+            "code": "1040205",
+            "name": "帽子",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1040300",
+        "name": "皮革毛皮制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1040301",
+            "name": "皮革毛皮制品",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

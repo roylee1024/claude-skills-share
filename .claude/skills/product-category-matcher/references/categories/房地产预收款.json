@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "房地产预收款",
+    "codes": [
+      "6020000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

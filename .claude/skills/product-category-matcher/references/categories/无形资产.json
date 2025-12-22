@@ -1,0 +1,35 @@
+{
+  "parent": {
+    "code": "4000000",
+    "name": "无形资产",
+    "level": "pian"
+  },
+  "category": {
+    "name": "无形资产",
+    "codes": [
+      "4010000",
+      "4020000",
+      "4050000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "4010100",
+        "name": "无形资产",
+        "level": "zhang"
+      },
+      {
+        "code": "4050100",
+        "name": "无形资产",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "4050101",
+            "name": "无形资产",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

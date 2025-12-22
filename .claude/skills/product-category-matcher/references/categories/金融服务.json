@@ -1,0 +1,45 @@
+{
+  "parent": {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "金融服务",
+    "codes": [
+      "3060000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "3060100",
+        "name": "金融服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3060101",
+            "name": "金融服务",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "3060200",
+        "name": "金融服务",
+        "level": "zhang"
+      },
+      {
+        "code": "3060300",
+        "name": "金融服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3060301",
+            "name": "保险服务",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

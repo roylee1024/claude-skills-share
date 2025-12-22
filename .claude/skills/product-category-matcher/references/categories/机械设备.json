@@ -1,0 +1,798 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "机械设备",
+    "codes": [
+      "1090000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1090100",
+        "name": "通用设备",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090101",
+            "name": "锅炉及辅助设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090102",
+            "name": "发动机",
+            "level": "jie"
+          },
+          {
+            "code": "1090103",
+            "name": "汽轮燃气轮水轮机",
+            "level": "jie"
+          },
+          {
+            "code": "1090104",
+            "name": "非电力相关原动机",
+            "level": "jie"
+          },
+          {
+            "code": "1090105",
+            "name": "机床",
+            "level": "jie"
+          },
+          {
+            "code": "1090110",
+            "name": "焊接设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090111",
+            "name": "小型起重设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090112",
+            "name": "起重机",
+            "level": "jie"
+          },
+          {
+            "code": "1090113",
+            "name": "工业车辆",
+            "level": "jie"
+          },
+          {
+            "code": "1090114",
+            "name": "搬运设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090117",
+            "name": "泵",
+            "level": "jie"
+          },
+          {
+            "code": "1090118",
+            "name": "气体压缩机",
+            "level": "jie"
+          },
+          {
+            "code": "1090119",
+            "name": "阀门龙头",
+            "level": "jie"
+          },
+          {
+            "code": "1090120",
+            "name": "液压元件",
+            "level": "jie"
+          },
+          {
+            "code": "1090121",
+            "name": "气动元件",
+            "level": "jie"
+          },
+          {
+            "code": "1090122",
+            "name": "真空应用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090123",
+            "name": "轴承",
+            "level": "jie"
+          },
+          {
+            "code": "1090124",
+            "name": "齿轮",
+            "level": "jie"
+          },
+          {
+            "code": "1090125",
+            "name": "密封垫",
+            "level": "jie"
+          },
+          {
+            "code": "1090126",
+            "name": "窑炉电炉",
+            "level": "jie"
+          },
+          {
+            "code": "1090127",
+            "name": "风机风扇",
+            "level": "jie"
+          },
+          {
+            "code": "1090128",
+            "name": "通用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090131",
+            "name": "制冷空调设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090132",
+            "name": "风动电动工具",
+            "level": "jie"
+          },
+          {
+            "code": "1090133",
+            "name": "喷枪",
+            "level": "jie"
+          },
+          {
+            "code": "1090134",
+            "name": "包装设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090135",
+            "name": "衡器",
+            "level": "jie"
+          },
+          {
+            "code": "1090136",
+            "name": "金属铸件",
+            "level": "jie"
+          },
+          {
+            "code": "1090137",
+            "name": "锻件",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1090200",
+        "name": "专用设备",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090201",
+            "name": "矿山专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090202",
+            "name": "石油开采设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090203",
+            "name": "建筑工程机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090205",
+            "name": "玻璃陶瓷设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090206",
+            "name": "冶金专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090207",
+            "name": "炼化专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090208",
+            "name": "橡胶加工设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090209",
+            "name": "塑料加工设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090210",
+            "name": "木材加工机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090211",
+            "name": "模具",
+            "level": "jie"
+          },
+          {
+            "code": "1090212",
+            "name": "专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090214",
+            "name": "食品制造机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090217",
+            "name": "烟草及盐加工机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090218",
+            "name": "农产品加工设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090219",
+            "name": "饲料生产设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090221",
+            "name": "造纸专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090222",
+            "name": "印刷专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090223",
+            "name": "信息化学品设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090224",
+            "name": "制药专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090225",
+            "name": "照明器具生产设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090226",
+            "name": "日化专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090227",
+            "name": "其他日用品生产设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090228",
+            "name": "纺织专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090229",
+            "name": "皮革专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090230",
+            "name": "服装加工机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090231",
+            "name": "电工机械设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090232",
+            "name": "电子工业设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090233",
+            "name": "金属处理机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090234",
+            "name": "航空航天设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090235",
+            "name": "农用车",
+            "level": "jie"
+          },
+          {
+            "code": "1090236",
+            "name": "农业机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090242",
+            "name": "医疗仪器器械",
+            "level": "jie"
+          },
+          {
+            "code": "1090249",
+            "name": "污染防治设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090250",
+            "name": "地质勘查设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090251",
+            "name": "邮政专用机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090252",
+            "name": "商用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090253",
+            "name": "公共安全设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090254",
+            "name": "交通管制设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090255",
+            "name": "水资源专用机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090256",
+            "name": "机器人",
+            "level": "jie"
+          },
+          {
+            "code": "1090299",
+            "name": "其他专用设备",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1090300",
+        "name": "交通运输设备",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090301",
+            "name": "交通运输设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090306",
+            "name": "机动车",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1090400",
+        "name": "电气机械",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090401",
+            "name": "发电机",
+            "level": "jie"
+          },
+          {
+            "code": "1090402",
+            "name": "发电机组",
+            "level": "jie"
+          },
+          {
+            "code": "1090403",
+            "name": "电动机",
+            "level": "jie"
+          },
+          {
+            "code": "1090404",
+            "name": "变压器整流器",
+            "level": "jie"
+          },
+          {
+            "code": "1090405",
+            "name": "电力电容器",
+            "level": "jie"
+          },
+          {
+            "code": "1090406",
+            "name": "高压开关设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090407",
+            "name": "配电控制设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090408",
+            "name": "电力电子元器件",
+            "level": "jie"
+          },
+          {
+            "code": "1090409",
+            "name": "电线电缆",
+            "level": "jie"
+          },
+          {
+            "code": "1090410",
+            "name": "光纤光缆",
+            "level": "jie"
+          },
+          {
+            "code": "1090411",
+            "name": "绝缘制品",
+            "level": "jie"
+          },
+          {
+            "code": "1090412",
+            "name": "内燃机电器材",
+            "level": "jie"
+          },
+          {
+            "code": "1090413",
+            "name": "电池",
+            "level": "jie"
+          },
+          {
+            "code": "1090414",
+            "name": "家用制冷器具",
+            "level": "jie"
+          },
+          {
+            "code": "1090415",
+            "name": "空调",
+            "level": "jie"
+          },
+          {
+            "code": "1090416",
+            "name": "家用通风电器具",
+            "level": "jie"
+          },
+          {
+            "code": "1090417",
+            "name": "家用厨房电器具",
+            "level": "jie"
+          },
+          {
+            "code": "1090418",
+            "name": "家用清洁电器具",
+            "level": "jie"
+          },
+          {
+            "code": "1090419",
+            "name": "家用美容保健电器",
+            "level": "jie"
+          },
+          {
+            "code": "1090420",
+            "name": "家用电热电力器",
+            "level": "jie"
+          },
+          {
+            "code": "1090421",
+            "name": "家用电器配件",
+            "level": "jie"
+          },
+          {
+            "code": "1090422",
+            "name": "非电力家用器具",
+            "level": "jie"
+          },
+          {
+            "code": "1090423",
+            "name": "电光源",
+            "level": "jie"
+          },
+          {
+            "code": "1090424",
+            "name": "照明装置",
+            "level": "jie"
+          },
+          {
+            "code": "1090425",
+            "name": "车辆照明信号装置",
+            "level": "jie"
+          },
+          {
+            "code": "1090426",
+            "name": "其他电气设备",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1090500",
+        "name": "通信设备计算机",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090501",
+            "name": "通信传输设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090502",
+            "name": "通信交换设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090503",
+            "name": "通信终端设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090504",
+            "name": "移动通信设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090506",
+            "name": "通信接入设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090507",
+            "name": "导航遥控设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090508",
+            "name": "广播电视设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090509",
+            "name": "电子计算机",
+            "level": "jie"
+          },
+          {
+            "code": "1090510",
+            "name": "计算机网络设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090511",
+            "name": "计算机外部设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090512",
+            "name": "计算机配套产品",
+            "level": "jie"
+          },
+          {
+            "code": "1090513",
+            "name": "信息安全产品",
+            "level": "jie"
+          },
+          {
+            "code": "1090514",
+            "name": "真空电子器件",
+            "level": "jie"
+          },
+          {
+            "code": "1090515",
+            "name": "半导体",
+            "level": "jie"
+          },
+          {
+            "code": "1090516",
+            "name": "光电子器件",
+            "level": "jie"
+          },
+          {
+            "code": "1090517",
+            "name": "集成电路",
+            "level": "jie"
+          },
+          {
+            "code": "1090518",
+            "name": "微电子组件",
+            "level": "jie"
+          },
+          {
+            "code": "1090519",
+            "name": "电子元件",
+            "level": "jie"
+          },
+          {
+            "code": "1090520",
+            "name": "敏感元件及传感器",
+            "level": "jie"
+          },
+          {
+            "code": "1090521",
+            "name": "印制电路板",
+            "level": "jie"
+          },
+          {
+            "code": "1090522",
+            "name": "家用音视频设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090599",
+            "name": "其他电子设备",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1090600",
+        "name": "仪器仪表办公用机械",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1090601",
+            "name": "工业自动控制仪表系统",
+            "level": "jie"
+          },
+          {
+            "code": "1090602",
+            "name": "工业仪表",
+            "level": "jie"
+          },
+          {
+            "code": "1090603",
+            "name": "电工仪器仪表",
+            "level": "jie"
+          },
+          {
+            "code": "1090604",
+            "name": "绘图测量仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090605",
+            "name": "分析仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090606",
+            "name": "试验检测机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090607",
+            "name": "环境监测仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090608",
+            "name": "汽车仪表",
+            "level": "jie"
+          },
+          {
+            "code": "1090609",
+            "name": "导航仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090610",
+            "name": "大地测量仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090611",
+            "name": "气象水文仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090612",
+            "name": "农用仪器仪表",
+            "level": "jie"
+          },
+          {
+            "code": "1090613",
+            "name": "地质地震专用仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090614",
+            "name": "教学专用仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090615",
+            "name": "核辐射测量仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090616",
+            "name": "光电测量仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090617",
+            "name": "纺织仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090618",
+            "name": "钟表",
+            "level": "jie"
+          },
+          {
+            "code": "1090619",
+            "name": "光学仪器",
+            "level": "jie"
+          },
+          {
+            "code": "1090620",
+            "name": "眼镜类产品",
+            "level": "jie"
+          },
+          {
+            "code": "1090621",
+            "name": "电影机械",
+            "level": "jie"
+          },
+          {
+            "code": "1090622",
+            "name": "照相器材",
+            "level": "jie"
+          },
+          {
+            "code": "1090624",
+            "name": "影像投影仪",
+            "level": "jie"
+          },
+          {
+            "code": "1090625",
+            "name": "复印胶版印制设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090626",
+            "name": "计算器货币专用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090627",
+            "name": "文化办公用设备",
+            "level": "jie"
+          },
+          {
+            "code": "1090699",
+            "name": "其他仪器仪表机械",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1099900",
+        "name": "其他机械设备",
+        "level": "zhang"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "电信服务",
+    "codes": [
+      "3030000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "3030100",
+        "name": "电信服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3030101",
+            "name": "电信服务",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

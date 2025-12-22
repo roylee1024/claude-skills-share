@@ -1,0 +1,2652 @@
+[
+  {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian",
+    "children": [
+      {
+        "code": "1010000",
+        "name": "农产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1010100",
+            "name": "农业产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1010101",
+                "name": "谷物",
+                "level": "jie"
+              },
+              {
+                "code": "1010102",
+                "name": "薯类",
+                "level": "jie"
+              },
+              {
+                "code": "1010103",
+                "name": "油料",
+                "level": "jie"
+              },
+              {
+                "code": "1010104",
+                "name": "干豆",
+                "level": "jie"
+              },
+              {
+                "code": "1010105",
+                "name": "棉花",
+                "level": "jie"
+              },
+              {
+                "code": "1010106",
+                "name": "生麻",
+                "level": "jie"
+              },
+              {
+                "code": "1010107",
+                "name": "糖料",
+                "level": "jie"
+              },
+              {
+                "code": "1010108",
+                "name": "烟草",
+                "level": "jie"
+              },
+              {
+                "code": "1010109",
+                "name": "饲料作物",
+                "level": "jie"
+              },
+              {
+                "code": "1010110",
+                "name": "水生植物",
+                "level": "jie"
+              },
+              {
+                "code": "1010111",
+                "name": "农副产品",
+                "level": "jie"
+              },
+              {
+                "code": "1010112",
+                "name": "蔬菜及食用菌",
+                "level": "jie"
+              },
+              {
+                "code": "1010113",
+                "name": "花卉",
+                "level": "jie"
+              },
+              {
+                "code": "1010114",
+                "name": "园艺产品",
+                "level": "jie"
+              },
+              {
+                "code": "1010115",
+                "name": "水果及坚果",
+                "level": "jie"
+              },
+              {
+                "code": "1010116",
+                "name": "茶及饮料",
+                "level": "jie"
+              },
+              {
+                "code": "1010117",
+                "name": "香料原料",
+                "level": "jie"
+              },
+              {
+                "code": "1010118",
+                "name": "中草药材",
+                "level": "jie"
+              },
+              {
+                "code": "1010119",
+                "name": "种子种苗",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1010200",
+            "name": "林业产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1010201",
+                "name": "林业产品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1010300",
+            "name": "动物及其产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1010301",
+                "name": "活牲畜",
+                "level": "jie"
+              },
+              {
+                "code": "1010302",
+                "name": "活家禽",
+                "level": "jie"
+              },
+              {
+                "code": "1010303",
+                "name": "畜禽产品",
+                "level": "jie"
+              },
+              {
+                "code": "1010304",
+                "name": "野生动物",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1010400",
+            "name": "海水产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1010401",
+                "name": "海水产品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1010500",
+            "name": "淡水产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1010501",
+                "name": "淡水产品",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1020000",
+        "name": "矿产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1020100",
+            "name": "煤炭",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1020101",
+                "name": "煤炭",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1020200",
+            "name": "石油天然气开采品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1020201",
+                "name": "原油",
+                "level": "jie"
+              },
+              {
+                "code": "1020202",
+                "name": "天然气",
+                "level": "jie"
+              },
+              {
+                "code": "1020203",
+                "name": "液化天然气",
+                "level": "jie"
+              },
+              {
+                "code": "1020204",
+                "name": "煤层气",
+                "level": "jie"
+              },
+              {
+                "code": "1020205",
+                "name": "天然气水合物",
+                "level": "jie"
+              },
+              {
+                "code": "1020206",
+                "name": "油页岩",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1020300",
+            "name": "黑色金属矿石",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1020301",
+                "name": "黑色金属矿石",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1020400",
+            "name": "有色金属矿石",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1020401",
+                "name": "有色金属矿石",
+                "level": "jie"
+              },
+              {
+                "code": "1020402",
+                "name": "贵金属矿石",
+                "level": "jie"
+              },
+              {
+                "code": "1020403",
+                "name": "稀有稀土金属矿石",
+                "level": "jie"
+              },
+              {
+                "code": "1020404",
+                "name": "放射性金属矿石",
+                "level": "jie"
+              },
+              {
+                "code": "1020499",
+                "name": "其他有色金属矿石",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1020500",
+            "name": "非金属矿石",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1020501",
+                "name": "非金属矿石",
+                "level": "jie"
+              },
+              {
+                "code": "1020506",
+                "name": "原盐",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1020600",
+            "name": "矿产品",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "1030000",
+        "name": "食品类产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1030100",
+            "name": "农副食品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1030101",
+                "name": "谷物细粉",
+                "level": "jie"
+              },
+              {
+                "code": "1030102",
+                "name": "谷物加工品",
+                "level": "jie"
+              },
+              {
+                "code": "1030103",
+                "name": "薯豆加工品",
+                "level": "jie"
+              },
+              {
+                "code": "1030104",
+                "name": "饲料",
+                "level": "jie"
+              },
+              {
+                "code": "1030105",
+                "name": "植物油",
+                "level": "jie"
+              },
+              {
+                "code": "1030106",
+                "name": "糖",
+                "level": "jie"
+              },
+              {
+                "code": "1030107",
+                "name": "肉及肉制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030108",
+                "name": "熟肉制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030109",
+                "name": "水产加工品",
+                "level": "jie"
+              },
+              {
+                "code": "1030110",
+                "name": "蔬菜加工品",
+                "level": "jie"
+              },
+              {
+                "code": "1030111",
+                "name": "果类加工品",
+                "level": "jie"
+              },
+              {
+                "code": "1030112",
+                "name": "淀粉制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030113",
+                "name": "豆制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030114",
+                "name": "蛋制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030199",
+                "name": "农副食品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1030200",
+            "name": "食品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1030201",
+                "name": "焙烤食品",
+                "level": "jie"
+              },
+              {
+                "code": "1030202",
+                "name": "糖果类食品",
+                "level": "jie"
+              },
+              {
+                "code": "1030203",
+                "name": "方便食品",
+                "level": "jie"
+              },
+              {
+                "code": "1030204",
+                "name": "乳制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030205",
+                "name": "罐头",
+                "level": "jie"
+              },
+              {
+                "code": "1030206",
+                "name": "调味品",
+                "level": "jie"
+              },
+              {
+                "code": "1030207",
+                "name": "发酵类制品",
+                "level": "jie"
+              },
+              {
+                "code": "1030208",
+                "name": "营养保健食品",
+                "level": "jie"
+              },
+              {
+                "code": "1030209",
+                "name": "冷冻饮品",
+                "level": "jie"
+              },
+              {
+                "code": "1030210",
+                "name": "加工盐",
+                "level": "jie"
+              },
+              {
+                "code": "1030211",
+                "name": "食品添加剂",
+                "level": "jie"
+              },
+              {
+                "code": "1030212",
+                "name": "食品用原料",
+                "level": "jie"
+              },
+              {
+                "code": "1030299",
+                "name": "其他食品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1030300",
+            "name": "饮料及酒",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1030301",
+                "name": "酒精",
+                "level": "jie"
+              },
+              {
+                "code": "1030302",
+                "name": "酒",
+                "level": "jie"
+              },
+              {
+                "code": "1030307",
+                "name": "软饮料",
+                "level": "jie"
+              },
+              {
+                "code": "1030308",
+                "name": "茶",
+                "level": "jie"
+              },
+              {
+                "code": "1030309",
+                "name": "饮料酒精原辅料",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1030400",
+            "name": "烟草制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1030401",
+                "name": "烟草制品",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1040000",
+        "name": "纺织服装皮革产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1040100",
+            "name": "纺织产品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1040101",
+                "name": "纺织产品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1040200",
+            "name": "服装鞋帽",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1040201",
+                "name": "服装",
+                "level": "jie"
+              },
+              {
+                "code": "1040204",
+                "name": "鞋",
+                "level": "jie"
+              },
+              {
+                "code": "1040205",
+                "name": "帽子",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1040300",
+            "name": "皮革毛皮制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1040301",
+                "name": "皮革毛皮制品",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1050000",
+        "name": "木制品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1050100",
+            "name": "木制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1050101",
+                "name": "木制品",
+                "level": "jie"
+              },
+              {
+                "code": "1050109",
+                "name": "竹制品",
+                "level": "jie"
+              },
+              {
+                "code": "1050110",
+                "name": "棕藤草制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1050200",
+            "name": "家具及配件",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1050201",
+                "name": "家具",
+                "level": "jie"
+              },
+              {
+                "code": "1050202",
+                "name": "家具配件",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1060000",
+        "name": "纸印刷品文教产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1060100",
+            "name": "纸制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1060101",
+                "name": "纸制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1060200",
+            "name": "印刷品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1060201",
+                "name": "印刷品",
+                "level": "jie"
+              },
+              {
+                "code": "1060204",
+                "name": "磁介质复制品",
+                "level": "jie"
+              },
+              {
+                "code": "1060205",
+                "name": "非磁介质复制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1060300",
+            "name": "软件电子出版物",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1060301",
+                "name": "软件",
+                "level": "jie"
+              },
+              {
+                "code": "1060302",
+                "name": "电子出版物",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1060400",
+            "name": "文教体育用品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1060401",
+                "name": "文具",
+                "level": "jie"
+              },
+              {
+                "code": "1060403",
+                "name": "教具",
+                "level": "jie"
+              },
+              {
+                "code": "1060404",
+                "name": "墨水",
+                "level": "jie"
+              },
+              {
+                "code": "1060406",
+                "name": "体育用品",
+                "level": "jie"
+              },
+              {
+                "code": "1060407",
+                "name": "乐器",
+                "level": "jie"
+              },
+              {
+                "code": "1060408",
+                "name": "玩具",
+                "level": "jie"
+              },
+              {
+                "code": "1060409",
+                "name": "游乐场设备",
+                "level": "jie"
+              },
+              {
+                "code": "1060410",
+                "name": "游艺器材",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1060500",
+            "name": "工艺品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1060501",
+                "name": "工艺品",
+                "level": "jie"
+              },
+              {
+                "code": "1060509",
+                "name": "珠宝首饰",
+                "level": "jie"
+              },
+              {
+                "code": "1060511",
+                "name": "保健休闲用品",
+                "level": "jie"
+              },
+              {
+                "code": "1060512",
+                "name": "日用杂品",
+                "level": "jie"
+              },
+              {
+                "code": "1060513",
+                "name": "宠物用品",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1070000",
+        "name": "石化医药产品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1070100",
+            "name": "石油加工炼焦",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070101",
+                "name": "石油制品",
+                "level": "jie"
+              },
+              {
+                "code": "1070102",
+                "name": "人造能源",
+                "level": "jie"
+              },
+              {
+                "code": "1070103",
+                "name": "焦炭产品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1070200",
+            "name": "化学原料及制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070201",
+                "name": "无机化学原料",
+                "level": "jie"
+              },
+              {
+                "code": "1070202",
+                "name": "有机化学原料",
+                "level": "jie"
+              },
+              {
+                "code": "1070203",
+                "name": "基础化学品",
+                "level": "jie"
+              },
+              {
+                "code": "1070204",
+                "name": "肥料",
+                "level": "jie"
+              },
+              {
+                "code": "1070206",
+                "name": "农药",
+                "level": "jie"
+              },
+              {
+                "code": "1070208",
+                "name": "涂料",
+                "level": "jie"
+              },
+              {
+                "code": "1070209",
+                "name": "油墨",
+                "level": "jie"
+              },
+              {
+                "code": "1070210",
+                "name": "颜料",
+                "level": "jie"
+              },
+              {
+                "code": "1070211",
+                "name": "染料",
+                "level": "jie"
+              },
+              {
+                "code": "1070212",
+                "name": "密封用填料",
+                "level": "jie"
+              },
+              {
+                "code": "1070213",
+                "name": "化学合成材料",
+                "level": "jie"
+              },
+              {
+                "code": "1070214",
+                "name": "化学试剂助剂",
+                "level": "jie"
+              },
+              {
+                "code": "1070215",
+                "name": "专项化学用品",
+                "level": "jie"
+              },
+              {
+                "code": "1070216",
+                "name": "林产化学产品",
+                "level": "jie"
+              },
+              {
+                "code": "1070217",
+                "name": "炸药烟火",
+                "level": "jie"
+              },
+              {
+                "code": "1070218",
+                "name": "信息化学品",
+                "level": "jie"
+              },
+              {
+                "code": "1070219",
+                "name": "环境污染处理剂",
+                "level": "jie"
+              },
+              {
+                "code": "1070220",
+                "name": "动物炭黑等",
+                "level": "jie"
+              },
+              {
+                "code": "1070221",
+                "name": "焊接用制品",
+                "level": "jie"
+              },
+              {
+                "code": "1070222",
+                "name": "洗涤剂",
+                "level": "jie"
+              },
+              {
+                "code": "1070223",
+                "name": "美容护肤品",
+                "level": "jie"
+              },
+              {
+                "code": "1070224",
+                "name": "口腔清洁护理品",
+                "level": "jie"
+              },
+              {
+                "code": "1070225",
+                "name": "香料",
+                "level": "jie"
+              },
+              {
+                "code": "1070226",
+                "name": "香精",
+                "level": "jie"
+              },
+              {
+                "code": "1070299",
+                "name": "其他化学制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1070300",
+            "name": "医药",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070301",
+                "name": "化学药品原药",
+                "level": "jie"
+              },
+              {
+                "code": "1070302",
+                "name": "化学药品制剂",
+                "level": "jie"
+              },
+              {
+                "code": "1070303",
+                "name": "中药饮片",
+                "level": "jie"
+              },
+              {
+                "code": "1070304",
+                "name": "中成药",
+                "level": "jie"
+              },
+              {
+                "code": "1070305",
+                "name": "兽用药品",
+                "level": "jie"
+              },
+              {
+                "code": "1070306",
+                "name": "生物化学药品",
+                "level": "jie"
+              },
+              {
+                "code": "1070307",
+                "name": "生物化学制品",
+                "level": "jie"
+              },
+              {
+                "code": "1070308",
+                "name": "医用材料",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1070400",
+            "name": "化学纤维",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070401",
+                "name": "化学纤维",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1070500",
+            "name": "橡胶制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070501",
+                "name": "橡胶制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1070600",
+            "name": "塑料制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1070601",
+                "name": "塑料制品",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1080000",
+        "name": "金属及非金属制品",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1080100",
+            "name": "非金属矿物制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1080101",
+                "name": "非金属矿物制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1080200",
+            "name": "黑色金属冶炼压延品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1080201",
+                "name": "黑色金属冶炼压延品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1080300",
+            "name": "有色金属冶炼压延品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1080301",
+                "name": "有色金属冶炼压延品",
+                "level": "jie"
+              },
+              {
+                "code": "1080311",
+                "name": "贵金属",
+                "level": "jie"
+              },
+              {
+                "code": "1080312",
+                "name": "稀有稀土金属",
+                "level": "jie"
+              },
+              {
+                "code": "1080313",
+                "name": "碱及碱土金属",
+                "level": "jie"
+              },
+              {
+                "code": "1080314",
+                "name": "有色金属合金",
+                "level": "jie"
+              },
+              {
+                "code": "1080315",
+                "name": "有色金属压延材",
+                "level": "jie"
+              },
+              {
+                "code": "1080322",
+                "name": "贵金属加工材",
+                "level": "jie"
+              },
+              {
+                "code": "1080323",
+                "name": "包覆贵金属金属材料",
+                "level": "jie"
+              },
+              {
+                "code": "1080324",
+                "name": "稀有稀土金属压延材",
+                "level": "jie"
+              },
+              {
+                "code": "1080325",
+                "name": "有色金属及合金",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1080400",
+            "name": "金属制品",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1080401",
+                "name": "金属制品",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1080500",
+            "name": "核燃料",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "1090000",
+        "name": "机械设备",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1090100",
+            "name": "通用设备",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090101",
+                "name": "锅炉及辅助设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090102",
+                "name": "发动机",
+                "level": "jie"
+              },
+              {
+                "code": "1090103",
+                "name": "汽轮燃气轮水轮机",
+                "level": "jie"
+              },
+              {
+                "code": "1090104",
+                "name": "非电力相关原动机",
+                "level": "jie"
+              },
+              {
+                "code": "1090105",
+                "name": "机床",
+                "level": "jie"
+              },
+              {
+                "code": "1090110",
+                "name": "焊接设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090111",
+                "name": "小型起重设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090112",
+                "name": "起重机",
+                "level": "jie"
+              },
+              {
+                "code": "1090113",
+                "name": "工业车辆",
+                "level": "jie"
+              },
+              {
+                "code": "1090114",
+                "name": "搬运设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090117",
+                "name": "泵",
+                "level": "jie"
+              },
+              {
+                "code": "1090118",
+                "name": "气体压缩机",
+                "level": "jie"
+              },
+              {
+                "code": "1090119",
+                "name": "阀门龙头",
+                "level": "jie"
+              },
+              {
+                "code": "1090120",
+                "name": "液压元件",
+                "level": "jie"
+              },
+              {
+                "code": "1090121",
+                "name": "气动元件",
+                "level": "jie"
+              },
+              {
+                "code": "1090122",
+                "name": "真空应用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090123",
+                "name": "轴承",
+                "level": "jie"
+              },
+              {
+                "code": "1090124",
+                "name": "齿轮",
+                "level": "jie"
+              },
+              {
+                "code": "1090125",
+                "name": "密封垫",
+                "level": "jie"
+              },
+              {
+                "code": "1090126",
+                "name": "窑炉电炉",
+                "level": "jie"
+              },
+              {
+                "code": "1090127",
+                "name": "风机风扇",
+                "level": "jie"
+              },
+              {
+                "code": "1090128",
+                "name": "通用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090131",
+                "name": "制冷空调设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090132",
+                "name": "风动电动工具",
+                "level": "jie"
+              },
+              {
+                "code": "1090133",
+                "name": "喷枪",
+                "level": "jie"
+              },
+              {
+                "code": "1090134",
+                "name": "包装设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090135",
+                "name": "衡器",
+                "level": "jie"
+              },
+              {
+                "code": "1090136",
+                "name": "金属铸件",
+                "level": "jie"
+              },
+              {
+                "code": "1090137",
+                "name": "锻件",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1090200",
+            "name": "专用设备",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090201",
+                "name": "矿山专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090202",
+                "name": "石油开采设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090203",
+                "name": "建筑工程机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090205",
+                "name": "玻璃陶瓷设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090206",
+                "name": "冶金专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090207",
+                "name": "炼化专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090208",
+                "name": "橡胶加工设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090209",
+                "name": "塑料加工设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090210",
+                "name": "木材加工机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090211",
+                "name": "模具",
+                "level": "jie"
+              },
+              {
+                "code": "1090212",
+                "name": "专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090214",
+                "name": "食品制造机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090217",
+                "name": "烟草及盐加工机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090218",
+                "name": "农产品加工设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090219",
+                "name": "饲料生产设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090221",
+                "name": "造纸专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090222",
+                "name": "印刷专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090223",
+                "name": "信息化学品设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090224",
+                "name": "制药专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090225",
+                "name": "照明器具生产设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090226",
+                "name": "日化专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090227",
+                "name": "其他日用品生产设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090228",
+                "name": "纺织专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090229",
+                "name": "皮革专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090230",
+                "name": "服装加工机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090231",
+                "name": "电工机械设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090232",
+                "name": "电子工业设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090233",
+                "name": "金属处理机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090234",
+                "name": "航空航天设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090235",
+                "name": "农用车",
+                "level": "jie"
+              },
+              {
+                "code": "1090236",
+                "name": "农业机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090242",
+                "name": "医疗仪器器械",
+                "level": "jie"
+              },
+              {
+                "code": "1090249",
+                "name": "污染防治设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090250",
+                "name": "地质勘查设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090251",
+                "name": "邮政专用机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090252",
+                "name": "商用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090253",
+                "name": "公共安全设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090254",
+                "name": "交通管制设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090255",
+                "name": "水资源专用机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090256",
+                "name": "机器人",
+                "level": "jie"
+              },
+              {
+                "code": "1090299",
+                "name": "其他专用设备",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1090300",
+            "name": "交通运输设备",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090301",
+                "name": "交通运输设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090306",
+                "name": "机动车",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1090400",
+            "name": "电气机械",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090401",
+                "name": "发电机",
+                "level": "jie"
+              },
+              {
+                "code": "1090402",
+                "name": "发电机组",
+                "level": "jie"
+              },
+              {
+                "code": "1090403",
+                "name": "电动机",
+                "level": "jie"
+              },
+              {
+                "code": "1090404",
+                "name": "变压器整流器",
+                "level": "jie"
+              },
+              {
+                "code": "1090405",
+                "name": "电力电容器",
+                "level": "jie"
+              },
+              {
+                "code": "1090406",
+                "name": "高压开关设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090407",
+                "name": "配电控制设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090408",
+                "name": "电力电子元器件",
+                "level": "jie"
+              },
+              {
+                "code": "1090409",
+                "name": "电线电缆",
+                "level": "jie"
+              },
+              {
+                "code": "1090410",
+                "name": "光纤光缆",
+                "level": "jie"
+              },
+              {
+                "code": "1090411",
+                "name": "绝缘制品",
+                "level": "jie"
+              },
+              {
+                "code": "1090412",
+                "name": "内燃机电器材",
+                "level": "jie"
+              },
+              {
+                "code": "1090413",
+                "name": "电池",
+                "level": "jie"
+              },
+              {
+                "code": "1090414",
+                "name": "家用制冷器具",
+                "level": "jie"
+              },
+              {
+                "code": "1090415",
+                "name": "空调",
+                "level": "jie"
+              },
+              {
+                "code": "1090416",
+                "name": "家用通风电器具",
+                "level": "jie"
+              },
+              {
+                "code": "1090417",
+                "name": "家用厨房电器具",
+                "level": "jie"
+              },
+              {
+                "code": "1090418",
+                "name": "家用清洁电器具",
+                "level": "jie"
+              },
+              {
+                "code": "1090419",
+                "name": "家用美容保健电器",
+                "level": "jie"
+              },
+              {
+                "code": "1090420",
+                "name": "家用电热电力器",
+                "level": "jie"
+              },
+              {
+                "code": "1090421",
+                "name": "家用电器配件",
+                "level": "jie"
+              },
+              {
+                "code": "1090422",
+                "name": "非电力家用器具",
+                "level": "jie"
+              },
+              {
+                "code": "1090423",
+                "name": "电光源",
+                "level": "jie"
+              },
+              {
+                "code": "1090424",
+                "name": "照明装置",
+                "level": "jie"
+              },
+              {
+                "code": "1090425",
+                "name": "车辆照明信号装置",
+                "level": "jie"
+              },
+              {
+                "code": "1090426",
+                "name": "其他电气设备",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1090500",
+            "name": "通信设备计算机",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090501",
+                "name": "通信传输设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090502",
+                "name": "通信交换设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090503",
+                "name": "通信终端设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090504",
+                "name": "移动通信设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090506",
+                "name": "通信接入设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090507",
+                "name": "导航遥控设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090508",
+                "name": "广播电视设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090509",
+                "name": "电子计算机",
+                "level": "jie"
+              },
+              {
+                "code": "1090510",
+                "name": "计算机网络设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090511",
+                "name": "计算机外部设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090512",
+                "name": "计算机配套产品",
+                "level": "jie"
+              },
+              {
+                "code": "1090513",
+                "name": "信息安全产品",
+                "level": "jie"
+              },
+              {
+                "code": "1090514",
+                "name": "真空电子器件",
+                "level": "jie"
+              },
+              {
+                "code": "1090515",
+                "name": "半导体",
+                "level": "jie"
+              },
+              {
+                "code": "1090516",
+                "name": "光电子器件",
+                "level": "jie"
+              },
+              {
+                "code": "1090517",
+                "name": "集成电路",
+                "level": "jie"
+              },
+              {
+                "code": "1090518",
+                "name": "微电子组件",
+                "level": "jie"
+              },
+              {
+                "code": "1090519",
+                "name": "电子元件",
+                "level": "jie"
+              },
+              {
+                "code": "1090520",
+                "name": "敏感元件及传感器",
+                "level": "jie"
+              },
+              {
+                "code": "1090521",
+                "name": "印制电路板",
+                "level": "jie"
+              },
+              {
+                "code": "1090522",
+                "name": "家用音视频设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090599",
+                "name": "其他电子设备",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1090600",
+            "name": "仪器仪表办公用机械",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1090601",
+                "name": "工业自动控制仪表系统",
+                "level": "jie"
+              },
+              {
+                "code": "1090602",
+                "name": "工业仪表",
+                "level": "jie"
+              },
+              {
+                "code": "1090603",
+                "name": "电工仪器仪表",
+                "level": "jie"
+              },
+              {
+                "code": "1090604",
+                "name": "绘图测量仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090605",
+                "name": "分析仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090606",
+                "name": "试验检测机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090607",
+                "name": "环境监测仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090608",
+                "name": "汽车仪表",
+                "level": "jie"
+              },
+              {
+                "code": "1090609",
+                "name": "导航仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090610",
+                "name": "大地测量仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090611",
+                "name": "气象水文仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090612",
+                "name": "农用仪器仪表",
+                "level": "jie"
+              },
+              {
+                "code": "1090613",
+                "name": "地质地震专用仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090614",
+                "name": "教学专用仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090615",
+                "name": "核辐射测量仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090616",
+                "name": "光电测量仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090617",
+                "name": "纺织仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090618",
+                "name": "钟表",
+                "level": "jie"
+              },
+              {
+                "code": "1090619",
+                "name": "光学仪器",
+                "level": "jie"
+              },
+              {
+                "code": "1090620",
+                "name": "眼镜类产品",
+                "level": "jie"
+              },
+              {
+                "code": "1090621",
+                "name": "电影机械",
+                "level": "jie"
+              },
+              {
+                "code": "1090622",
+                "name": "照相器材",
+                "level": "jie"
+              },
+              {
+                "code": "1090624",
+                "name": "影像投影仪",
+                "level": "jie"
+              },
+              {
+                "code": "1090625",
+                "name": "复印胶版印制设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090626",
+                "name": "计算器货币专用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090627",
+                "name": "文化办公用设备",
+                "level": "jie"
+              },
+              {
+                "code": "1090699",
+                "name": "其他仪器仪表机械",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1099900",
+            "name": "其他机械设备",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "1100000",
+        "name": "电力热力水燃气",
+        "level": "lei",
+        "children": [
+          {
+            "code": "1100100",
+            "name": "电力热力冷气",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1100101",
+                "name": "发电及供电",
+                "level": "jie"
+              },
+              {
+                "code": "1100102",
+                "name": "热力",
+                "level": "jie"
+              },
+              {
+                "code": "1100103",
+                "name": "冷气",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1100200",
+            "name": "燃气",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1100201",
+                "name": "燃气",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "1100300",
+            "name": "水冰雪",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "1100301",
+                "name": "水冰雪",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "2000000",
+    "name": "劳务",
+    "level": "pian",
+    "children": [
+      {
+        "code": "2010000",
+        "name": "劳务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "2010100",
+            "name": "劳务",
+            "level": "zhang"
+          },
+          {
+            "code": "2010200",
+            "name": "劳务",
+            "level": "zhang"
+          },
+          {
+            "code": "2010300",
+            "name": "劳务",
+            "level": "zhang"
+          },
+          {
+            "code": "2010400",
+            "name": "劳务",
+            "level": "zhang"
+          },
+          {
+            "code": "2010500",
+            "name": "劳务",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "2020000",
+        "name": "劳务",
+        "level": "lei"
+      },
+      {
+        "code": "2030000",
+        "name": "劳务",
+        "level": "lei"
+      },
+      {
+        "code": "2040000",
+        "name": "劳务",
+        "level": "lei"
+      }
+    ]
+  },
+  {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian",
+    "children": [
+      {
+        "code": "3010000",
+        "name": "运输服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3010100",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010101",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3010200",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010201",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3010300",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010301",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3010400",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010401",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3010500",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010502",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3010600",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3010601",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3019900",
+            "name": "运输服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3019901",
+                "name": "运输服务",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "3020000",
+        "name": "邮政服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3020100",
+            "name": "邮政服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3020101",
+                "name": "邮政服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3020200",
+            "name": "邮政服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3020300",
+            "name": "邮政服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3020301",
+                "name": "邮政服务",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "3030000",
+        "name": "电信服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3030100",
+            "name": "电信服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3030101",
+                "name": "电信服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3030200",
+            "name": "电信服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3030201",
+                "name": "电信服务",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "3040000",
+        "name": "现代服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3040100",
+            "name": "研发和技术服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040101",
+                "name": "研发和技术服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040200",
+            "name": "信息技术服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040201",
+                "name": "信息技术服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040300",
+            "name": "文化创意服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040301",
+                "name": "设计服务",
+                "level": "jie"
+              },
+              {
+                "code": "3040303",
+                "name": "广告服务",
+                "level": "jie"
+              },
+              {
+                "code": "3040304",
+                "name": "会展服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040400",
+            "name": "物流辅助服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040401",
+                "name": "物流辅助服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040500",
+            "name": "租赁服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040501",
+                "name": "融资租赁",
+                "level": "jie"
+              },
+              {
+                "code": "3040502",
+                "name": "经营租赁",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040600",
+            "name": "鉴证咨询服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040601",
+                "name": "鉴证咨询服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040700",
+            "name": "广播影视服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040701",
+                "name": "广播影视服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3040800",
+            "name": "商务辅助服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3040801",
+                "name": "企业管理服务",
+                "level": "jie"
+              },
+              {
+                "code": "3040802",
+                "name": "经纪代理服务",
+                "level": "jie"
+              },
+              {
+                "code": "3040803",
+                "name": "人力资源服务",
+                "level": "jie"
+              },
+              {
+                "code": "3040804",
+                "name": "安全保护服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3049900",
+            "name": "现代服务",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "3050000",
+        "name": "建筑服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3050100",
+            "name": "建筑服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3050200",
+            "name": "建筑服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3050300",
+            "name": "建筑服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3050400",
+            "name": "建筑服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3059900",
+            "name": "建筑服务",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "3060000",
+        "name": "金融服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3060100",
+            "name": "金融服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3060101",
+                "name": "金融服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3060200",
+            "name": "金融服务",
+            "level": "zhang"
+          },
+          {
+            "code": "3060300",
+            "name": "金融服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3060301",
+                "name": "保险服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3060400",
+            "name": "金融服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3060401",
+                "name": "金融服务",
+                "level": "jie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "3070000",
+        "name": "生活服务",
+        "level": "lei",
+        "children": [
+          {
+            "code": "3070100",
+            "name": "生活服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3070101",
+                "name": "生活服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3070200",
+            "name": "生活服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3070201",
+                "name": "生活服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3070300",
+            "name": "生活服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3070301",
+                "name": "旅游服务",
+                "level": "jie"
+              },
+              {
+                "code": "3070302",
+                "name": "生活服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3070400",
+            "name": "生活服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3070401",
+                "name": "餐饮服务",
+                "level": "jie"
+              },
+              {
+                "code": "3070402",
+                "name": "住宿服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3070500",
+            "name": "生活服务",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "3070501",
+                "name": "生活服务",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "3079900",
+            "name": "生活服务",
+            "level": "zhang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "4000000",
+    "name": "无形资产",
+    "level": "pian",
+    "children": [
+      {
+        "code": "4010000",
+        "name": "无形资产",
+        "level": "lei",
+        "children": [
+          {
+            "code": "4010100",
+            "name": "无形资产",
+            "level": "zhang"
+          },
+          {
+            "code": "4010200",
+            "name": "无形资产",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "4020000",
+        "name": "无形资产",
+        "level": "lei"
+      },
+      {
+        "code": "4030000",
+        "name": "无形资产",
+        "level": "lei"
+      },
+      {
+        "code": "4040000",
+        "name": "无形资产",
+        "level": "lei"
+      },
+      {
+        "code": "4050000",
+        "name": "无形资产",
+        "level": "lei",
+        "children": [
+          {
+            "code": "4050100",
+            "name": "无形资产",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "4050101",
+                "name": "无形资产",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "4050200",
+            "name": "无形资产",
+            "level": "zhang"
+          },
+          {
+            "code": "4050300",
+            "name": "无形资产",
+            "level": "zhang"
+          },
+          {
+            "code": "4059900",
+            "name": "无形资产",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "4060000",
+        "name": "无形资产",
+        "level": "lei"
+      }
+    ]
+  },
+  {
+    "code": "5000000",
+    "name": "不动产",
+    "level": "pian",
+    "children": [
+      {
+        "code": "5010000",
+        "name": "不动产",
+        "level": "lei",
+        "children": [
+          {
+            "code": "5010100",
+            "name": "不动产",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "5010101",
+                "name": "不动产",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "5010200",
+            "name": "不动产",
+            "level": "zhang",
+            "children": [
+              {
+                "code": "5010201",
+                "name": "不动产",
+                "level": "jie"
+              }
+            ]
+          },
+          {
+            "code": "5019900",
+            "name": "不动产",
+            "level": "zhang"
+          }
+        ]
+      },
+      {
+        "code": "5020000",
+        "name": "不动产",
+        "level": "lei"
+      },
+      {
+        "code": "5030000",
+        "name": "不动产",
+        "level": "lei"
+      }
+    ]
+  },
+  {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian",
+    "children": [
+      {
+        "code": "6010000",
+        "name": "预付卡销售",
+        "level": "lei"
+      },
+      {
+        "code": "6020000",
+        "name": "房地产预收款",
+        "level": "lei"
+      },
+      {
+        "code": "6030000",
+        "name": "补开营业税发票",
+        "level": "lei"
+      },
+      {
+        "code": "6040000",
+        "name": "代收印花税",
+        "level": "lei"
+      },
+      {
+        "code": "6050000",
+        "name": "代收车船使用税",
+        "level": "lei"
+      },
+      {
+        "code": "6060000",
+        "name": "融资性售后回租承租方出售资产",
+        "level": "lei"
+      },
+      {
+        "code": "6070000",
+        "name": "资产重组涉及的不动产",
+        "level": "lei"
+      },
+      {
+        "code": "6080000",
+        "name": "资产重组涉及的土地使用权",
+        "level": "lei"
+      },
+      {
+        "code": "6090000",
+        "name": "代理进口免税货物货款",
+        "level": "lei"
+      },
+      {
+        "code": "6100000",
+        "name": "有奖发票奖金",
+        "level": "lei"
+      },
+      {
+        "code": "6110000",
+        "name": "不征税自来水",
+        "level": "lei"
+      },
+      {
+        "code": "6120000",
+        "name": "建筑服务预收款",
+        "level": "lei"
+      }
+    ]
+  }
+]

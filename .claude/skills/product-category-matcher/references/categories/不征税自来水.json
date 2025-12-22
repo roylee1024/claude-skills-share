@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "不征税自来水",
+    "codes": [
+      "6110000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

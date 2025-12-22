@@ -1,0 +1,575 @@
+[
+  {
+    "code": "1010000",
+    "all_codes": [
+      "1010000"
+    ],
+    "name": "农产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "农产品.json",
+    "node_count": 32,
+    "file_size": 3927,
+    "keywords": [
+      "农业产品",
+      "动物及其产品",
+      "林业产品",
+      "油料",
+      "活家禽",
+      "活牲畜",
+      "海水产品",
+      "淡水产品",
+      "畜禽产品",
+      "薯类",
+      "谷物"
+    ]
+  },
+  {
+    "code": "1020000",
+    "all_codes": [
+      "1020000"
+    ],
+    "name": "矿产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "矿产品.json",
+    "node_count": 22,
+    "file_size": 2815,
+    "keywords": [
+      "原油",
+      "原盐",
+      "天然气",
+      "有色金属矿石",
+      "液化天然气",
+      "煤炭",
+      "石油天然气开采品",
+      "矿产品",
+      "稀有稀土金属矿石",
+      "贵金属矿石",
+      "非金属矿石",
+      "黑色金属矿石"
+    ]
+  },
+  {
+    "code": "1030000",
+    "all_codes": [
+      "1030000"
+    ],
+    "name": "食品类产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "食品类产品.json",
+    "node_count": 39,
+    "file_size": 4770,
+    "keywords": [
+      "农副食品",
+      "方便食品",
+      "烟草制品",
+      "焙烤食品",
+      "糖果类食品",
+      "薯豆加工品",
+      "谷物加工品",
+      "谷物细粉",
+      "软饮料",
+      "酒",
+      "酒精",
+      "食品",
+      "饮料及酒"
+    ]
+  },
+  {
+    "code": "1040000",
+    "all_codes": [
+      "1040000"
+    ],
+    "name": "纺织服装皮革产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "纺织服装皮革产品.json",
+    "node_count": 9,
+    "file_size": 1213,
+    "keywords": [
+      "帽子",
+      "服装",
+      "服装鞋帽",
+      "皮革毛皮制品",
+      "纺织产品",
+      "鞋"
+    ]
+  },
+  {
+    "code": "1050000",
+    "all_codes": [
+      "1050000"
+    ],
+    "name": "木制品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "木制品.json",
+    "node_count": 8,
+    "file_size": 1065,
+    "keywords": [
+      "家具",
+      "家具及配件",
+      "家具配件",
+      "木制品",
+      "棕藤草制品",
+      "竹制品"
+    ]
+  },
+  {
+    "code": "1060000",
+    "all_codes": [
+      "1060000"
+    ],
+    "name": "纸印刷品文教产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "纸印刷品文教产品.json",
+    "node_count": 25,
+    "file_size": 3142,
+    "keywords": [
+      "保健休闲用品",
+      "印刷品",
+      "墨水",
+      "工艺品",
+      "教具",
+      "文具",
+      "文教体育用品",
+      "珠宝首饰",
+      "电子出版物",
+      "磁介质复制品",
+      "纸制品",
+      "软件",
+      "软件电子出版物",
+      "非磁介质复制品"
+    ]
+  },
+  {
+    "code": "1070000",
+    "all_codes": [
+      "1070000"
+    ],
+    "name": "石化医药产品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "石化医药产品.json",
+    "node_count": 46,
+    "file_size": 5718,
+    "keywords": [
+      "中药饮片",
+      "人造能源",
+      "化学原料及制品",
+      "化学纤维",
+      "化学药品制剂",
+      "化学药品原药",
+      "医药",
+      "基础化学品",
+      "塑料制品",
+      "无机化学原料",
+      "有机化学原料",
+      "橡胶制品",
+      "焦炭产品",
+      "石油制品",
+      "石油加工炼焦"
+    ]
+  },
+  {
+    "code": "1080000",
+    "all_codes": [
+      "1080000"
+    ],
+    "name": "金属及非金属制品",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "金属及非金属制品.json",
+    "node_count": 19,
+    "file_size": 2552,
+    "keywords": [
+      "有色金属冶炼压延品",
+      "核燃料",
+      "稀有稀土金属",
+      "贵金属",
+      "金属制品",
+      "非金属矿物制品",
+      "黑色金属冶炼压延品"
+    ]
+  },
+  {
+    "code": "1090000",
+    "all_codes": [
+      "1090000"
+    ],
+    "name": "机械设备",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "机械设备.json",
+    "node_count": 155,
+    "file_size": 19241,
+    "keywords": [
+      "专用设备",
+      "交通运输设备",
+      "仪器仪表办公用机械",
+      "其他机械设备",
+      "发动机",
+      "发电机",
+      "发电机组",
+      "工业仪表",
+      "工业自动控制仪表系统",
+      "建筑工程机械",
+      "机动车",
+      "汽轮燃气轮水轮机",
+      "电动机",
+      "电工仪器仪表",
+      "电气机械"
+    ]
+  },
+  {
+    "code": "1100000",
+    "all_codes": [
+      "1100000"
+    ],
+    "name": "电力热力水燃气",
+    "parent_code": "1000000",
+    "parent_name": "货物",
+    "filename": "电力热力水燃气.json",
+    "node_count": 9,
+    "file_size": 1198,
+    "keywords": [
+      "冷气",
+      "发电及供电",
+      "水冰雪",
+      "热力",
+      "燃气",
+      "电力热力冷气"
+    ]
+  },
+  {
+    "code": "2010000",
+    "all_codes": [
+      "2010000",
+      "2020000"
+    ],
+    "name": "劳务",
+    "parent_code": "2000000",
+    "parent_name": "劳务",
+    "filename": "劳务.json",
+    "node_count": 2,
+    "file_size": 322,
+    "keywords": [
+      "劳务"
+    ]
+  },
+  {
+    "code": "3010000",
+    "all_codes": [
+      "3010000"
+    ],
+    "name": "运输服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "运输服务.json",
+    "node_count": 3,
+    "file_size": 474,
+    "keywords": [
+      "运输服务"
+    ]
+  },
+  {
+    "code": "3020000",
+    "all_codes": [
+      "3020000"
+    ],
+    "name": "邮政服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "邮政服务.json",
+    "node_count": 4,
+    "file_size": 575,
+    "keywords": [
+      "邮政服务"
+    ]
+  },
+  {
+    "code": "3030000",
+    "all_codes": [
+      "3030000"
+    ],
+    "name": "电信服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "电信服务.json",
+    "node_count": 3,
+    "file_size": 474,
+    "keywords": [
+      "电信服务"
+    ]
+  },
+  {
+    "code": "3040000",
+    "all_codes": [
+      "3040000"
+    ],
+    "name": "现代服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "现代服务.json",
+    "node_count": 24,
+    "file_size": 3155,
+    "keywords": [
+      "人力资源服务",
+      "企业管理服务",
+      "会展服务",
+      "信息技术服务",
+      "商务辅助服务",
+      "广告服务",
+      "广播影视服务",
+      "文化创意服务",
+      "物流辅助服务",
+      "研发和技术服务",
+      "租赁服务",
+      "经纪代理服务",
+      "经营租赁",
+      "融资租赁",
+      "设计服务"
+    ]
+  },
+  {
+    "code": "3050000",
+    "all_codes": [
+      "3050000"
+    ],
+    "name": "建筑服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "建筑服务.json",
+    "node_count": 2,
+    "file_size": 323,
+    "keywords": [
+      "建筑服务"
+    ]
+  },
+  {
+    "code": "3060000",
+    "all_codes": [
+      "3060000"
+    ],
+    "name": "金融服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "金融服务.json",
+    "node_count": 6,
+    "file_size": 827,
+    "keywords": [
+      "保险服务",
+      "金融服务"
+    ]
+  },
+  {
+    "code": "3070000",
+    "all_codes": [
+      "3070000"
+    ],
+    "name": "生活服务",
+    "parent_code": "3000000",
+    "parent_name": "销售服务",
+    "filename": "生活服务.json",
+    "node_count": 9,
+    "file_size": 1198,
+    "keywords": [
+      "住宿服务",
+      "旅游服务",
+      "生活服务",
+      "餐饮服务"
+    ]
+  },
+  {
+    "code": "4010000",
+    "all_codes": [
+      "4010000",
+      "4020000",
+      "4050000"
+    ],
+    "name": "无形资产",
+    "parent_code": "4000000",
+    "parent_name": "无形资产",
+    "filename": "无形资产.json",
+    "node_count": 4,
+    "file_size": 609,
+    "keywords": [
+      "无形资产"
+    ]
+  },
+  {
+    "code": "5010000",
+    "all_codes": [
+      "5010000",
+      "5020000"
+    ],
+    "name": "不动产",
+    "parent_code": "5000000",
+    "parent_name": "不动产",
+    "filename": "不动产.json",
+    "node_count": 4,
+    "file_size": 577,
+    "keywords": [
+      "不动产"
+    ]
+  },
+  {
+    "code": "6010000",
+    "all_codes": [
+      "6010000"
+    ],
+    "name": "预付卡销售",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "预付卡销售.json",
+    "node_count": 1,
+    "file_size": 224,
+    "keywords": []
+  },
+  {
+    "code": "6020000",
+    "all_codes": [
+      "6020000"
+    ],
+    "name": "房地产预收款",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "房地产预收款.json",
+    "node_count": 1,
+    "file_size": 227,
+    "keywords": []
+  },
+  {
+    "code": "6030000",
+    "all_codes": [
+      "6030000"
+    ],
+    "name": "补开营业税发票",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "补开营业税发票.json",
+    "node_count": 1,
+    "file_size": 230,
+    "keywords": []
+  },
+  {
+    "code": "6040000",
+    "all_codes": [
+      "6040000"
+    ],
+    "name": "代收印花税",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "代收印花税.json",
+    "node_count": 1,
+    "file_size": 224,
+    "keywords": []
+  },
+  {
+    "code": "6050000",
+    "all_codes": [
+      "6050000"
+    ],
+    "name": "代收车船使用税",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "代收车船使用税.json",
+    "node_count": 1,
+    "file_size": 230,
+    "keywords": []
+  },
+  {
+    "code": "6060000",
+    "all_codes": [
+      "6060000"
+    ],
+    "name": "融资性售后回租承租方出售资产",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "融资性售后回租承租方出售资产.json",
+    "node_count": 1,
+    "file_size": 251,
+    "keywords": []
+  },
+  {
+    "code": "6070000",
+    "all_codes": [
+      "6070000"
+    ],
+    "name": "资产重组涉及的不动产",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "资产重组涉及的不动产.json",
+    "node_count": 1,
+    "file_size": 239,
+    "keywords": []
+  },
+  {
+    "code": "6080000",
+    "all_codes": [
+      "6080000"
+    ],
+    "name": "资产重组涉及的土地使用权",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "资产重组涉及的土地使用权.json",
+    "node_count": 1,
+    "file_size": 245,
+    "keywords": []
+  },
+  {
+    "code": "6090000",
+    "all_codes": [
+      "6090000"
+    ],
+    "name": "代理进口免税货物货款",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "代理进口免税货物货款.json",
+    "node_count": 1,
+    "file_size": 239,
+    "keywords": []
+  },
+  {
+    "code": "6100000",
+    "all_codes": [
+      "6100000"
+    ],
+    "name": "有奖发票奖金",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "有奖发票奖金.json",
+    "node_count": 1,
+    "file_size": 227,
+    "keywords": []
+  },
+  {
+    "code": "6110000",
+    "all_codes": [
+      "6110000"
+    ],
+    "name": "不征税自来水",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "不征税自来水.json",
+    "node_count": 1,
+    "file_size": 227,
+    "keywords": []
+  },
+  {
+    "code": "6120000",
+    "all_codes": [
+      "6120000"
+    ],
+    "name": "建筑服务预收款",
+    "parent_code": "6000000",
+    "parent_name": "不征税项目",
+    "filename": "建筑服务预收款.json",
+    "node_count": 1,
+    "file_size": 230,
+    "keywords": []
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "矿产品",
+    "codes": [
+      "1020000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1020100",
+        "name": "煤炭",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1020101",
+            "name": "煤炭",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1020200",
+        "name": "石油天然气开采品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1020201",
+            "name": "原油",
+            "level": "jie"
+          },
+          {
+            "code": "1020202",
+            "name": "天然气",
+            "level": "jie"
+          },
+          {
+            "code": "1020203",
+            "name": "液化天然气",
+            "level": "jie"
+          },
+          {
+            "code": "1020204",
+            "name": "煤层气",
+            "level": "jie"
+          },
+          {
+            "code": "1020205",
+            "name": "天然气水合物",
+            "level": "jie"
+          },
+          {
+            "code": "1020206",
+            "name": "油页岩",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1020300",
+        "name": "黑色金属矿石",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1020301",
+            "name": "黑色金属矿石",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1020400",
+        "name": "有色金属矿石",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1020401",
+            "name": "有色金属矿石",
+            "level": "jie"
+          },
+          {
+            "code": "1020402",
+            "name": "贵金属矿石",
+            "level": "jie"
+          },
+          {
+            "code": "1020403",
+            "name": "稀有稀土金属矿石",
+            "level": "jie"
+          },
+          {
+            "code": "1020404",
+            "name": "放射性金属矿石",
+            "level": "jie"
+          },
+          {
+            "code": "1020499",
+            "name": "其他有色金属矿石",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1020500",
+        "name": "非金属矿石",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1020501",
+            "name": "非金属矿石",
+            "level": "jie"
+          },
+          {
+            "code": "1020506",
+            "name": "原盐",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1020600",
+        "name": "矿产品",
+        "level": "zhang"
+      }
+    ]
+  }
+}

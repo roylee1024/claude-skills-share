@@ -1,0 +1,181 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "农产品",
+    "codes": [
+      "1010000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1010100",
+        "name": "农业产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1010101",
+            "name": "谷物",
+            "level": "jie"
+          },
+          {
+            "code": "1010102",
+            "name": "薯类",
+            "level": "jie"
+          },
+          {
+            "code": "1010103",
+            "name": "油料",
+            "level": "jie"
+          },
+          {
+            "code": "1010104",
+            "name": "干豆",
+            "level": "jie"
+          },
+          {
+            "code": "1010105",
+            "name": "棉花",
+            "level": "jie"
+          },
+          {
+            "code": "1010106",
+            "name": "生麻",
+            "level": "jie"
+          },
+          {
+            "code": "1010107",
+            "name": "糖料",
+            "level": "jie"
+          },
+          {
+            "code": "1010108",
+            "name": "烟草",
+            "level": "jie"
+          },
+          {
+            "code": "1010109",
+            "name": "饲料作物",
+            "level": "jie"
+          },
+          {
+            "code": "1010110",
+            "name": "水生植物",
+            "level": "jie"
+          },
+          {
+            "code": "1010111",
+            "name": "农副产品",
+            "level": "jie"
+          },
+          {
+            "code": "1010112",
+            "name": "蔬菜及食用菌",
+            "level": "jie"
+          },
+          {
+            "code": "1010113",
+            "name": "花卉",
+            "level": "jie"
+          },
+          {
+            "code": "1010114",
+            "name": "园艺产品",
+            "level": "jie"
+          },
+          {
+            "code": "1010115",
+            "name": "水果及坚果",
+            "level": "jie"
+          },
+          {
+            "code": "1010116",
+            "name": "茶及饮料",
+            "level": "jie"
+          },
+          {
+            "code": "1010117",
+            "name": "香料原料",
+            "level": "jie"
+          },
+          {
+            "code": "1010118",
+            "name": "中草药材",
+            "level": "jie"
+          },
+          {
+            "code": "1010119",
+            "name": "种子种苗",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1010200",
+        "name": "林业产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1010201",
+            "name": "林业产品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1010300",
+        "name": "动物及其产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1010301",
+            "name": "活牲畜",
+            "level": "jie"
+          },
+          {
+            "code": "1010302",
+            "name": "活家禽",
+            "level": "jie"
+          },
+          {
+            "code": "1010303",
+            "name": "畜禽产品",
+            "level": "jie"
+          },
+          {
+            "code": "1010304",
+            "name": "野生动物",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1010400",
+        "name": "海水产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1010401",
+            "name": "海水产品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1010500",
+        "name": "淡水产品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1010501",
+            "name": "淡水产品",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

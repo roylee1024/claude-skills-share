@@ -1,0 +1,114 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "金属及非金属制品",
+    "codes": [
+      "1080000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1080100",
+        "name": "非金属矿物制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1080101",
+            "name": "非金属矿物制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1080200",
+        "name": "黑色金属冶炼压延品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1080201",
+            "name": "黑色金属冶炼压延品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1080300",
+        "name": "有色金属冶炼压延品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1080301",
+            "name": "有色金属冶炼压延品",
+            "level": "jie"
+          },
+          {
+            "code": "1080311",
+            "name": "贵金属",
+            "level": "jie"
+          },
+          {
+            "code": "1080312",
+            "name": "稀有稀土金属",
+            "level": "jie"
+          },
+          {
+            "code": "1080313",
+            "name": "碱及碱土金属",
+            "level": "jie"
+          },
+          {
+            "code": "1080314",
+            "name": "有色金属合金",
+            "level": "jie"
+          },
+          {
+            "code": "1080315",
+            "name": "有色金属压延材",
+            "level": "jie"
+          },
+          {
+            "code": "1080322",
+            "name": "贵金属加工材",
+            "level": "jie"
+          },
+          {
+            "code": "1080323",
+            "name": "包覆贵金属金属材料",
+            "level": "jie"
+          },
+          {
+            "code": "1080324",
+            "name": "稀有稀土金属压延材",
+            "level": "jie"
+          },
+          {
+            "code": "1080325",
+            "name": "有色金属及合金",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1080400",
+        "name": "金属制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1080401",
+            "name": "金属制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1080500",
+        "name": "核燃料",
+        "level": "zhang"
+      }
+    ]
+  }
+}

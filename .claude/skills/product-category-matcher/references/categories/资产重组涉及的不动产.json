@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "资产重组涉及的不动产",
+    "codes": [
+      "6070000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "parent": {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "生活服务",
+    "codes": [
+      "3070000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "3070100",
+        "name": "生活服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3070101",
+            "name": "生活服务",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "3070300",
+        "name": "生活服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3070301",
+            "name": "旅游服务",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "3070400",
+        "name": "生活服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3070401",
+            "name": "餐饮服务",
+            "level": "jie"
+          },
+          {
+            "code": "3070402",
+            "name": "住宿服务",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "3079900",
+        "name": "生活服务",
+        "level": "zhang"
+      }
+    ]
+  }
+}

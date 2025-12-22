@@ -1,0 +1,214 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "食品类产品",
+    "codes": [
+      "1030000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1030100",
+        "name": "农副食品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1030101",
+            "name": "谷物细粉",
+            "level": "jie"
+          },
+          {
+            "code": "1030102",
+            "name": "谷物加工品",
+            "level": "jie"
+          },
+          {
+            "code": "1030103",
+            "name": "薯豆加工品",
+            "level": "jie"
+          },
+          {
+            "code": "1030104",
+            "name": "饲料",
+            "level": "jie"
+          },
+          {
+            "code": "1030105",
+            "name": "植物油",
+            "level": "jie"
+          },
+          {
+            "code": "1030106",
+            "name": "糖",
+            "level": "jie"
+          },
+          {
+            "code": "1030107",
+            "name": "肉及肉制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030108",
+            "name": "熟肉制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030109",
+            "name": "水产加工品",
+            "level": "jie"
+          },
+          {
+            "code": "1030110",
+            "name": "蔬菜加工品",
+            "level": "jie"
+          },
+          {
+            "code": "1030111",
+            "name": "果类加工品",
+            "level": "jie"
+          },
+          {
+            "code": "1030112",
+            "name": "淀粉制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030113",
+            "name": "豆制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030114",
+            "name": "蛋制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030199",
+            "name": "农副食品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1030200",
+        "name": "食品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1030201",
+            "name": "焙烤食品",
+            "level": "jie"
+          },
+          {
+            "code": "1030202",
+            "name": "糖果类食品",
+            "level": "jie"
+          },
+          {
+            "code": "1030203",
+            "name": "方便食品",
+            "level": "jie"
+          },
+          {
+            "code": "1030204",
+            "name": "乳制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030205",
+            "name": "罐头",
+            "level": "jie"
+          },
+          {
+            "code": "1030206",
+            "name": "调味品",
+            "level": "jie"
+          },
+          {
+            "code": "1030207",
+            "name": "发酵类制品",
+            "level": "jie"
+          },
+          {
+            "code": "1030208",
+            "name": "营养保健食品",
+            "level": "jie"
+          },
+          {
+            "code": "1030209",
+            "name": "冷冻饮品",
+            "level": "jie"
+          },
+          {
+            "code": "1030210",
+            "name": "加工盐",
+            "level": "jie"
+          },
+          {
+            "code": "1030211",
+            "name": "食品添加剂",
+            "level": "jie"
+          },
+          {
+            "code": "1030212",
+            "name": "食品用原料",
+            "level": "jie"
+          },
+          {
+            "code": "1030299",
+            "name": "其他食品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1030300",
+        "name": "饮料及酒",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1030301",
+            "name": "酒精",
+            "level": "jie"
+          },
+          {
+            "code": "1030302",
+            "name": "酒",
+            "level": "jie"
+          },
+          {
+            "code": "1030307",
+            "name": "软饮料",
+            "level": "jie"
+          },
+          {
+            "code": "1030308",
+            "name": "茶",
+            "level": "jie"
+          },
+          {
+            "code": "1030309",
+            "name": "饮料酒精原辅料",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1030400",
+        "name": "烟草制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1030401",
+            "name": "烟草制品",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

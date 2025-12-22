@@ -1,0 +1,253 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "石化医药产品",
+    "codes": [
+      "1070000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1070100",
+        "name": "石油加工炼焦",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070101",
+            "name": "石油制品",
+            "level": "jie"
+          },
+          {
+            "code": "1070102",
+            "name": "人造能源",
+            "level": "jie"
+          },
+          {
+            "code": "1070103",
+            "name": "焦炭产品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1070200",
+        "name": "化学原料及制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070201",
+            "name": "无机化学原料",
+            "level": "jie"
+          },
+          {
+            "code": "1070202",
+            "name": "有机化学原料",
+            "level": "jie"
+          },
+          {
+            "code": "1070203",
+            "name": "基础化学品",
+            "level": "jie"
+          },
+          {
+            "code": "1070204",
+            "name": "肥料",
+            "level": "jie"
+          },
+          {
+            "code": "1070206",
+            "name": "农药",
+            "level": "jie"
+          },
+          {
+            "code": "1070208",
+            "name": "涂料",
+            "level": "jie"
+          },
+          {
+            "code": "1070209",
+            "name": "油墨",
+            "level": "jie"
+          },
+          {
+            "code": "1070210",
+            "name": "颜料",
+            "level": "jie"
+          },
+          {
+            "code": "1070211",
+            "name": "染料",
+            "level": "jie"
+          },
+          {
+            "code": "1070212",
+            "name": "密封用填料",
+            "level": "jie"
+          },
+          {
+            "code": "1070213",
+            "name": "化学合成材料",
+            "level": "jie"
+          },
+          {
+            "code": "1070214",
+            "name": "化学试剂助剂",
+            "level": "jie"
+          },
+          {
+            "code": "1070215",
+            "name": "专项化学用品",
+            "level": "jie"
+          },
+          {
+            "code": "1070216",
+            "name": "林产化学产品",
+            "level": "jie"
+          },
+          {
+            "code": "1070217",
+            "name": "炸药烟火",
+            "level": "jie"
+          },
+          {
+            "code": "1070218",
+            "name": "信息化学品",
+            "level": "jie"
+          },
+          {
+            "code": "1070219",
+            "name": "环境污染处理剂",
+            "level": "jie"
+          },
+          {
+            "code": "1070220",
+            "name": "动物炭黑等",
+            "level": "jie"
+          },
+          {
+            "code": "1070221",
+            "name": "焊接用制品",
+            "level": "jie"
+          },
+          {
+            "code": "1070222",
+            "name": "洗涤剂",
+            "level": "jie"
+          },
+          {
+            "code": "1070223",
+            "name": "美容护肤品",
+            "level": "jie"
+          },
+          {
+            "code": "1070224",
+            "name": "口腔清洁护理品",
+            "level": "jie"
+          },
+          {
+            "code": "1070225",
+            "name": "香料",
+            "level": "jie"
+          },
+          {
+            "code": "1070226",
+            "name": "香精",
+            "level": "jie"
+          },
+          {
+            "code": "1070299",
+            "name": "其他化学制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1070300",
+        "name": "医药",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070301",
+            "name": "化学药品原药",
+            "level": "jie"
+          },
+          {
+            "code": "1070302",
+            "name": "化学药品制剂",
+            "level": "jie"
+          },
+          {
+            "code": "1070303",
+            "name": "中药饮片",
+            "level": "jie"
+          },
+          {
+            "code": "1070304",
+            "name": "中成药",
+            "level": "jie"
+          },
+          {
+            "code": "1070305",
+            "name": "兽用药品",
+            "level": "jie"
+          },
+          {
+            "code": "1070306",
+            "name": "生物化学药品",
+            "level": "jie"
+          },
+          {
+            "code": "1070307",
+            "name": "生物化学制品",
+            "level": "jie"
+          },
+          {
+            "code": "1070308",
+            "name": "医用材料",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1070400",
+        "name": "化学纤维",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070401",
+            "name": "化学纤维",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1070500",
+        "name": "橡胶制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070501",
+            "name": "橡胶制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1070600",
+        "name": "塑料制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1070601",
+            "name": "塑料制品",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

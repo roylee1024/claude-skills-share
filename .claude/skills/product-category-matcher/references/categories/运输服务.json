@@ -1,0 +1,28 @@
+{
+  "parent": {
+    "code": "3000000",
+    "name": "销售服务",
+    "level": "pian"
+  },
+  "category": {
+    "name": "运输服务",
+    "codes": [
+      "3010000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "3010100",
+        "name": "运输服务",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "3010101",
+            "name": "运输服务",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}

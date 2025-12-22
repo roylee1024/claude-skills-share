@@ -1,0 +1,15 @@
+{
+  "parent": {
+    "code": "6000000",
+    "name": "不征税项目",
+    "level": "pian"
+  },
+  "category": {
+    "name": "有奖发票奖金",
+    "codes": [
+      "6100000"
+    ],
+    "level": "lei",
+    "children": []
+  }
+}

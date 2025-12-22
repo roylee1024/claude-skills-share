@@ -1,0 +1,55 @@
+{
+  "parent": {
+    "code": "1000000",
+    "name": "货物",
+    "level": "pian"
+  },
+  "category": {
+    "name": "木制品",
+    "codes": [
+      "1050000"
+    ],
+    "level": "lei",
+    "children": [
+      {
+        "code": "1050100",
+        "name": "木制品",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1050101",
+            "name": "木制品",
+            "level": "jie"
+          },
+          {
+            "code": "1050109",
+            "name": "竹制品",
+            "level": "jie"
+          },
+          {
+            "code": "1050110",
+            "name": "棕藤草制品",
+            "level": "jie"
+          }
+        ]
+      },
+      {
+        "code": "1050200",
+        "name": "家具及配件",
+        "level": "zhang",
+        "children": [
+          {
+            "code": "1050201",
+            "name": "家具",
+            "level": "jie"
+          },
+          {
+            "code": "1050202",
+            "name": "家具配件",
+            "level": "jie"
+          }
+        ]
+      }
+    ]
+  }
+}
